@@ -46,8 +46,8 @@ struct Authorization: JSONJoy {
 }
 
 struct Login {
-    let clientId = "80b1798b0b410dd723ee"
-    let clientSecret = "58b7abd90008cb39626802d4bb9444c53d9d79ad"
+    let clientId = "<YOUR_CLIENT_ID>"
+    let clientSecret = "<YOUR_CLIENT_SECRET>"
     var basicAuth = ""
     
     init(username: String, password: String) {
